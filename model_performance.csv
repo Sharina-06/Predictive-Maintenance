@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Random Forest,98.0,71.21,69.12,70.15
+XGBoost,98.7,90.38,69.12,78.33
+SVM,91.3,27.16,92.65,42.0
