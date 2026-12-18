@@ -13,7 +13,7 @@ st.set_page_config(
 )
 
 # Dashboard title
-st.title("⚙️ Machine Learning-Based Predictive Maintenance System")
+st.title("⚙️ Machine Learning-Based Industrial Equipment Failure Prediction And Predictive Maintenance System")
 st.write("Predict industrial machine failures using machine learning.")
 
 st.divider()
